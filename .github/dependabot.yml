@@ -15,6 +15,9 @@ updates:
       # knip and typescript-eslint cap their typescript peer below 7. Remove once they support it.
       - dependency-name: typescript
         update-types: ["version-update:semver-major"]
+      # next caps its optional sass peer at ^1.3.0, so npm ci fails on sass 2. Remove once it supports it.
+      - dependency-name: sass
+        update-types: ["version-update:semver-major"]
     groups:
       # Released together and must stay on the same version.
       next:
